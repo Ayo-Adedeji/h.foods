@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import logo from '../assets/WhatsApp Image 2026-06-03 at 2.13.09 PM.jpeg'
+import logo from '../assets/WhatsApp_Image_2026-06-03_at_2.13.09_PM-removebg-preview.png'
 
 const quickLinks = [
   { label: 'Home', to: '/' },
@@ -70,7 +70,7 @@ export default function Footer() {
               <img
                 src={logo}
                 alt="InstaCook Spices"
-                className="h-14 w-auto object-contain"
+                className="h-20 w-auto object-contain"
               />
             </div>
             <p className="text-sm leading-relaxed" style={{ color: '#F5EDE0', opacity: 0.75, fontFamily: '"Outfit", sans-serif' }}>

@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import { Link, NavLink, useNavigate } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
-import logo from '../assets/WhatsApp Image 2026-06-03 at 2.13.09 PM.jpeg'
+import logo from '../assets/WhatsApp_Image_2026-06-03_at_2.13.09_PM-removebg-preview.png'
 
 const navLinks = [
   { label: 'Home', to: '/', isHash: false },
@@ -38,13 +38,13 @@ export default function Navbar() {
       }`}
     >
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16 md:h-20">
+        <div className="flex items-center justify-between h-20 md:h-24">
           {/* Logo */}
           <Link to="/" className="flex items-center" onClick={() => setMobileOpen(false)}>
             <img
               src={logo}
               alt="InstaCook Spices"
-              className="h-10 md:h-12 w-auto object-contain"
+              className="h-16 md:h-20 w-auto object-contain transition-all duration-300"
             />
           </Link>
 
